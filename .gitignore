@@ -1,0 +1,9 @@
+.playwright-cli/
+output/
+!artifacts/
+!artifacts/**
+*.log
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
